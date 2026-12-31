@@ -4,7 +4,7 @@ This repository collects supplementary materials for research publications. Each
 
 ## Scheduling the migration to post-quantum cryptography in smart cities
 
-[View the notebook](PQC_SmarCity/Paluch_PQC_eksperyment.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/lp830623/publication-materials/blob/main/PQC_SmarCity/Paluch_PQC_eksperyment.ipynb)
+[View the notebook](PQC_SmartCity/Paluch_PQC_eksperyment.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/lp830623/publication-materials/blob/main/PQC_SmartCity/Paluch_PQC_eksperyment.ipynb)
 
 The notebook compares three ways to schedule six migration tasks across ten time slots. It uses synthetic data and includes explanations in Polish.
 
